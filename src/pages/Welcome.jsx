@@ -89,7 +89,7 @@ export default function Welcome() {
             <div className="w-3 h-3 rounded-full bg-red-400" />
             <div className="w-3 h-3 rounded-full bg-yellow-400" />
             <div className="w-3 h-3 rounded-full bg-green-400" />
-            <div className="ml-3 text-xs text-slate-400">stadi-asld.vercel.app</div>
+            <div className="ml-3 text-xs text-slate-400">могнэм.рф</div>
           </div>
           <div className="p-6 md:p-8 text-left bg-slate-50 dark:bg-slate-950">
             <div className="max-w-md mx-auto space-y-3">
